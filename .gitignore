@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Claude Code local config
+.claude/settings.local.json
+
+# Per-session work logs (kept locally, not committed)
+sessions.md
+wins.md
+futureplans.md
